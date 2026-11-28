@@ -1,6 +1,6 @@
 # Portfolio
 
-A static, single-page portfolio. There is no build step: `index.html` and `styles.css` are the whole site.
+A static, single-page portfolio. There is no build step: `index.html`, `styles.css`, `app.js` and `img/` are the whole site.
 
 ## Preview locally
 
