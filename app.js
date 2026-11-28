@@ -54,6 +54,13 @@
       });
     }
   }
+  function split(el) {
+    var t = el.textContent; el.textContent = '';
+    t.split('').forEach(function (c) { var i = document.createElement('i'); i.textContent = c; el.appendChild(i); });
+  }
+  $('.name').setAttribute('aria-hidden', 'true');
+  $$('.name .wd').forEach(split);
+  $$('.flex').forEach(function (f) { f.setAttribute('aria-label', f.textContent); split($('span', f)); });
   var hero = $('.hero'), me = $('.me');
   flexType(hero, $$('.name i'), 640, true);
   $$('.flex').forEach(function (f) { flexType(f, $$('i', f), 620, false); });
